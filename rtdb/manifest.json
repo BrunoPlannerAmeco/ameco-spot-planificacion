@@ -1,5 +1,24 @@
 [
   {
+    "file": "amecoSpotPlanner_2026-12-02T06-31-04-937Z.json",
+    "exportedAt": "2026-12-02T06:31:04.937Z",
+    "reason": "scheduled",
+    "root": "amecoSpotPlanner",
+    "sizeBytes": 681384,
+    "counts": {
+      "accessMeta": 3,
+      "accreditations": 1,
+      "auditLogs": 394,
+      "cargosCatalog": 2,
+      "errorLogs": 4,
+      "legacyStorage": 24,
+      "sites": 1,
+      "storage": 1,
+      "users": 3,
+      "workers": 36
+    }
+  },
+  {
     "file": "amecoSpotPlanner_2026-11-30T21-57-17-402Z.json",
     "exportedAt": "2026-11-30T21:57:17.402Z",
     "reason": "scheduled",
@@ -541,25 +560,6 @@
       "accessMeta": 3,
       "accreditations": 1,
       "auditLogs": 369,
-      "cargosCatalog": 2,
-      "errorLogs": 4,
-      "legacyStorage": 24,
-      "sites": 1,
-      "storage": 1,
-      "users": 3,
-      "workers": 36
-    }
-  },
-  {
-    "file": "amecoSpotPlanner_2026-11-01T15-44-37-559Z.json",
-    "exportedAt": "2026-11-01T15:44:37.559Z",
-    "reason": "scheduled",
-    "root": "amecoSpotPlanner",
-    "sizeBytes": 676402,
-    "counts": {
-      "accessMeta": 3,
-      "accreditations": 1,
-      "auditLogs": 367,
       "cargosCatalog": 2,
       "errorLogs": 4,
       "legacyStorage": 24,
