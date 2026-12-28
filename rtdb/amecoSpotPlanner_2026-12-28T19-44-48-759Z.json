@@ -1,7 +1,7 @@
 {
   "format": "ameco-spot-planner-rtdb-backup",
   "schemaVersion": 1,
-  "exportedAt": "2026-11-27T18:41:13.040Z",
+  "exportedAt": "2026-12-28T19:44:48.759Z",
   "reason": "scheduled",
   "projectId": "ameco-spot-planificacion",
   "root": "amecoSpotPlanner",
