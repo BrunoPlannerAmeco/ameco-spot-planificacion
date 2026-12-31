@@ -1,5 +1,24 @@
 [
   {
+    "file": "amecoSpotPlanner_2026-12-31T16-58-28-450Z.json",
+    "exportedAt": "2026-12-31T16:58:28.450Z",
+    "reason": "scheduled",
+    "root": "amecoSpotPlanner",
+    "sizeBytes": 681384,
+    "counts": {
+      "accessMeta": 3,
+      "accreditations": 1,
+      "auditLogs": 394,
+      "cargosCatalog": 2,
+      "errorLogs": 4,
+      "legacyStorage": 24,
+      "sites": 1,
+      "storage": 1,
+      "users": 3,
+      "workers": 36
+    }
+  },
+  {
     "file": "amecoSpotPlanner_2026-12-30T16-48-35-336Z.json",
     "exportedAt": "2026-12-30T16:48:35.336Z",
     "reason": "scheduled",
